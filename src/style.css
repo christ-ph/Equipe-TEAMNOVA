@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --vert-profond: #1b4332;
+  --vert-clair: #2d6a4f;
+  --ocre: #c9852e;
+  --ocre-clair: #e2a857;
+  --fond: #faf6ef;
+  --fond-carte: #ffffff;
+  --texte: #1a1a1a;
+  --texte-doux: #5c5650;
+  --alerte: #b23a2e;
+  --succes: #2d6a4f;
+  --bordure: #e6ddc9;
+
+  --police-titre: 'Fraunces', serif;
+  --police-corps: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--police-corps);
+  background: var(--fond);
+  color: var(--texte);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--police-titre);
+  font-weight: 600;
+  color: var(--vert-profond);
+  margin: 0;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+  min-height: 100vh;
+}
+
+.carte {
+  background: var(--fond-carte);
+  border: 1px solid var(--bordure);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.bouton {
+  font-family: var(--police-corps);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.15s ease;
+}
+
+.bouton:active {
+  transform: scale(0.98);
+}
+
+.bouton-principal {
+  background: var(--vert-profond);
+  color: white;
+}
+
+.bouton-principal:hover {
+  background: var(--vert-clair);
+}
+
+.bouton-principal:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.bouton-secondaire {
+  background: transparent;
+  color: var(--vert-profond);
+  border: 1.5px solid var(--vert-profond);
+}
+
+.champ {
+  width: 100%;
+  font-family: var(--police-corps);
+  font-size: 15px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--bordure);
+  border-radius: 8px;
+  background: var(--fond-carte);
+  color: var(--texte);
+}
+
+.champ:focus {
+  outline: 2px solid var(--ocre);
+  outline-offset: 1px;
+  border-color: var(--ocre);
+}
+
+.etiquette {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--texte-doux);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 100px;
+}
+
+.badge-succes {
+  background: #e4f1e9;
+  color: var(--succes);
+}
+
+.badge-alerte {
+  background: #f7e4e1;
+  color: var(--alerte);
+}
+
+.badge-ocre {
+  background: #f7ead4;
+  color: var(--ocre);
+}
